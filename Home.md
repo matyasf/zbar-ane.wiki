@@ -1,1 +1,37 @@
-Welcome to the zbar-ane wiki!
+Barcode/QR code reader AIR native extension, that uses the ZBar library. It uses Zbar 0.2 for Android and Zbar from http://code.google.com/p/qr-zbar-ane/ for iOS.   
+Usage:   
+```actioncript
+var zb:Zbar = new Zbar();
+zb.scanCode( onQRCode );   
+.....
+private function onQRCode(statusCode:String,decodedTxt:String):void {   
+// do something with the result   
+}   
+```   
+Your app.xml file needs to have added this to the Android manifestAdditions:   
+```xml
+<uses-permission android:name="android.permission.CAMERA" />    
+<uses-feature android:name="android.hardware.camera" android:required="false"/>    
+<uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>   
+<application>   
+    <activity android:name="com.blogspot.visualscripts.activity.LaunchActivity" />   
+    <activity android:name="com.blogspot.visualscripts.activity.CodeReaderActivity" />   
+</application>   
+```  
+Limitations:   
+Does NOT support Android devices with only a front-facing camera e.g. Nexus 7. (This would raise the minimum requiement for the app to Android 2.3)   
+
+To compile this project with Flash builder:   
+- Import this project to Flash builder   
+- Edit the FLEX_HOME property in build.xml, so it points to your Flex SDK.   
+- Right click the build.xml file, then run As -> Ant build   
+- Finally clean the project, that uses this .ANE, so it notices the changes.   
+   
+The Java project can be edited in Ecplise with Android developer tools installed   
+(make sure that you compile it as a library project, so it generates a .jar file.).
+
+License:
+No license. You do what you want with it. I'd be happy if you send me a message, if you found it useful.
+This project uses the Zbar library from http://zbar.sourceforge.net/
+The iOS part of the ANE is from http://code.google.com/p/qr-zbar-ane/
+See the above mentioned sites for their own licenses.
