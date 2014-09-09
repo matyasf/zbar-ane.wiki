@@ -13,14 +13,13 @@ private function onQRCode(statusCode:String,decodedTxt:String):void {
 // do something with the result   
 }   
 ```   
-Your app.xml file needs to have added this to the Android manifestAdditions:   
+Your app.xml file needs to have this to the Android manifestAdditions:   
 ```xml
 <uses-permission android:name="android.permission.CAMERA" />    
 <uses-feature android:name="android.hardware.camera" android:required="false"/>    
 <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>   
 <application>   
-    <activity android:name="com.blogspot.visualscripts.activity.LaunchActivity" />   
-    <activity android:name="com.blogspot.visualscripts.activity.CodeReaderActivity" />   
+    <activity android:name="com.blogspot.visualscripts.activity.LaunchActivity" /> 
 </application>   
 ```  
 
