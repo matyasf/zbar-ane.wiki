@@ -20,6 +20,7 @@ Your app.xml file needs to have added this to the Android manifestAdditions:
     <activity android:name="com.blogspot.visualscripts.activity.CodeReaderActivity" />   
 </application>   
 ```  
+
 ## Limitations:   
 Does NOT work with Android 2.2 or lower. (minimum API level is 10)  
 
