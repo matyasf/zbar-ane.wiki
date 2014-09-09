@@ -21,7 +21,7 @@ Your app.xml file needs to have added this to the Android manifestAdditions:
 </application>   
 ```  
 ## Limitations:   
-Does NOT support Android devices with only a front-facing camera e.g. Nexus 7. (This would raise the minimum requiement for the app to Android 2.3)   
+Does NOT work with Android 2.2 or lower. (minimum API level is 10)  
 
 ## compiling   
 .swc in Flash builder.    
@@ -34,10 +34,8 @@ iOS:
 See http://code.google.com/p/qr-zbar-ane/ 
 
 Putting it together:  
-- Import this project to Flash builder   
 - Edit the FLEX_HOME property in build.xml, so it points to your Flex SDK.   
-- Right click the build.xml file, then run As -> Ant build   
-- Finally clean the Flash project, that uses this .ANE, so it notices the changes.   
+- Make sure that Ant is installed, then go to the root folder and type "ant"       
 See build.xml for details.  
 
 ## License:
