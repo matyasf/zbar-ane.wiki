@@ -3,7 +3,7 @@ Barcode/QR code reader AIR native extension, that uses the ZBar library. It uses
 If you want to test the Android code reader part quickly install the apk from https://github.com/matyasf/zbar-ane/blob/master/java/bin/ZbarANE.apk
   
 ## Usage:   
-Get the .ane from zbar-ane/builddir/zbar.ane. Add this .ane to the native extensions used by your project.  
+Download the .ane from https://github.com/matyasf/zbar-ane/blob/master/builddir/zbar.ane . Add this .ane to the native extensions used by your project.  
 To use in ActionScript:
 ```actioncript
 var zb:Zbar = new Zbar();
