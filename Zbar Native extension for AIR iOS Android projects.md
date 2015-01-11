@@ -7,6 +7,10 @@ Download the .ane from https://github.com/matyasf/zbar-ane/blob/master/builddir/
 To use in ActionScript:
 ```actioncript
 var zb:Zbar = new Zbar();
+// On Android you can specify what to scan for, this reduces false positives and lowers scan time
+zb.setConfig(ZbarSymbolType.ALL, ZbarSymbolSetting.ENABLE, 0); // disables everything
+zb.setConfig(ZbarSymbolType.QRCODE, ZbarSymbolSetting.ENABLE, 1); // enable QR code scanning
+
 zb.scanCode( onQRCode ); // brings up the scanning camera view and starts scanning  
 ...   
 private function onQRCode(statusCode:String,decodedTxt:String):void {   
