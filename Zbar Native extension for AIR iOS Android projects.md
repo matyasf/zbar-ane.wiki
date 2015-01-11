@@ -24,7 +24,8 @@ Your app.xml file needs to have this to the Android manifestAdditions:
 ```  
 
 ## Limitations:   
-Does NOT work with Android 2.2 or lower. (minimum API level is 10)  
+Does NOT work with Android 2.2 or lower. (minimum API level is 10)   
+The camera view shuts down as soon as it performs a valid scan.   
 
 ## compiling   
 .swc in Flash builder.    
